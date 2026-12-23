@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:00:22.426598+00:00",
+ "updated": "2026-12-23T16:45:45.138304+00:00",
  "federal": [
   {
    "name": "John Cornyn",
@@ -553,6 +553,16 @@
    "url": "https://openstates.org/person/cesar-blanco-1t6P6FAKteIokjU90fp0hk/"
   },
   {
+   "name": "David Cook",
+   "last": "Cook",
+   "chamber": "upper",
+   "district": 22,
+   "party": "Republican",
+   "email": "david.cook@senate.texas.gov",
+   "phone": "512-463-0122",
+   "url": "https://openstates.org/person/david-cook-1NcFF8KHbc3WePAjghYFba/"
+  },
+  {
    "name": "Donna Campbell",
    "last": "Campbell",
    "chamber": "upper",
@@ -943,14 +953,14 @@
    "url": "https://openstates.org/person/carl-tepper-4MlyqWmjmJumaF7SXa66iy/"
   },
   {
-   "name": "Caroline Dunmoyer",
-   "last": "Dunmoyer",
+   "name": "Caroline Fairly",
+   "last": "Fairly",
    "chamber": "lower",
    "district": 87,
    "party": "Republican",
    "email": "caroline.fairly@house.texas.gov",
    "phone": "512-463-0470",
-   "url": "https://openstates.org/person/caroline-dunmoyer-2o4tA3aohdr1OeuxSVioMY/"
+   "url": "https://openstates.org/person/caroline-fairly-2o4tA3aohdr1OeuxSVioMY/"
   },
   {
    "name": "Caroline Harris Davila",
@@ -1113,16 +1123,6 @@
    "url": "https://openstates.org/person/daniel-alders-7UDK36WVSLMv2YhaIQ4KLm/"
   },
   {
-   "name": "David Cook",
-   "last": "Cook",
-   "chamber": "lower",
-   "district": 96,
-   "party": "Republican",
-   "email": "david.cook@house.texas.gov",
-   "phone": "512-463-0374",
-   "url": "https://openstates.org/person/david-cook-1NcFF8KHbc3WePAjghYFba/"
-  },
-  {
    "name": "David Lowe",
    "last": "Lowe",
    "chamber": "lower",
@@ -1281,16 +1281,6 @@
    "email": "gina.hinojosa@house.texas.gov",
    "phone": "512-463-0668",
    "url": "https://openstates.org/person/gina-hinojosa-xfLWJ5Zor5hbGpZ6gzLVx/"
-  },
-  {
-   "name": "Giovanni Capriglione",
-   "last": "Capriglione",
-   "chamber": "lower",
-   "district": 98,
-   "party": "Republican",
-   "email": "giovanni.capriglione@house.texas.gov",
-   "phone": "512-463-0690",
-   "url": "https://openstates.org/person/giovanni-capriglione-1yVnj32RILyVrsmUCTc8PW/"
   },
   {
    "name": "Greg Bonnen",
