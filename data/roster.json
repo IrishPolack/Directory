@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:12:50.241443+00:00",
+ "updated": "2026-12-29T17:27:19.010905+00:00",
  "federal": [
   {
    "name": "John Cornyn",
@@ -643,16 +643,6 @@
    "url": "https://openstates.org/person/molly-cook-CbquXy4vrkiibbaBH6Snp/"
   },
   {
-   "name": "Nathan Johnson",
-   "last": "Johnson",
-   "chamber": "upper",
-   "district": 16,
-   "party": "Democratic",
-   "email": "nathan.johnson@senate.texas.gov",
-   "phone": "512-463-0116",
-   "url": "https://openstates.org/person/nathan-johnson-6madvoe1F2w6yhp3otuEsZ/"
-  },
-  {
    "name": "Paul Bettencourt",
    "last": "Bettencourt",
    "chamber": "upper",
@@ -711,16 +701,6 @@
    "email": "royce.west@senate.texas.gov",
    "phone": "512-463-0123",
    "url": "https://openstates.org/person/royce-west-6XbsQfyfEjn6cM4xIcmPNY/"
-  },
-  {
-   "name": "Sarah Eckhardt",
-   "last": "Eckhardt",
-   "chamber": "upper",
-   "district": 14,
-   "party": "Democratic",
-   "email": "sarah.eckhardt@senate.texas.gov",
-   "phone": "512-463-0114",
-   "url": "https://openstates.org/person/sarah-eckhardt-ztk394IxJazT224wAWjyK/"
   },
   {
    "name": "Tan Parker",
